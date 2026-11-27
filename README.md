@@ -286,6 +286,8 @@ More is already planned, and no doubt we'll find more as we go. The aim is to ge
 
 **Nocturnal.** Keep an eye on his Unreal Engine project too (link coming soon).
 
+**MadMikeyB (GameFront).** A huge thank you for opening up GameFront's API so mods can be downloaded right inside the game. **[gamefront.com](https://www.gamefront.com)**
+
 **Also:** **Michael Okuda**, whose LCARS design language the screens follow. And the tools that made the exe work possible: **Ghidra** and **pycdc**.
 
 **The Morrowind modding community:** MGE XE, Greatness7's 64-bit helper work and OpenMW showed what an old engine can do, and they shared it openly. OpenMW alone has been built in the open since 2008, nearly 20 years of work, and MGE XE is open source too. Our Memory Helper follows the same idea.
