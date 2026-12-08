@@ -298,6 +298,10 @@ Run `COLLECT-LOGS.bat` (Linux: `./patch.sh logs`), then send the zip it makes wi
 
 Controller causing trouble? Close the game and set `[ControllerNX] Enabled|0` in options.cfg.
 
+## GitHub contributions
+
+- Moriarteh (MeX): GridMeX
+
 ---
 
 <sub>Star Trek: Bridge Commander was made by Totally Games and published by Activision. Star Trek belongs to CBS Studios / Paramount. This is a fan project and isn't made or endorsed by any of them.</sub>
