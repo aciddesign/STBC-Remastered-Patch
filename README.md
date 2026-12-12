@@ -2,8 +2,6 @@
 
 [![Windows: supported](https://img.shields.io/badge/Windows-supported-2ea44f?logo=windows&logoColor=white)](#install)
 [![Linux: supported](https://img.shields.io/badge/Linux%20(Proton%2FWine)-supported-2ea44f?logo=linux&logoColor=white)](#install)
-[![Steam Deck: coming soon](https://img.shields.io/badge/Steam%20Deck-coming%20soon-lightgrey?logo=steamdeck&logoColor=white)](#whats-to-come)
-[![macOS: coming soon](https://img.shields.io/badge/macOS-coming%20soon-lightgrey?logo=apple&logoColor=white)](#whats-to-come)
 [![Latest release](https://img.shields.io/github/v/release/aciddesign/STBC-Remastered-Patch?include_prereleases&label=latest%20release)](https://github.com/aciddesign/STBC-Remastered-Patch/releases)
 [![Game: Star Trek Bridge Commander](https://img.shields.io/badge/game-Star%20Trek%3A%20Bridge%20Commander%20(2002)-blue)](#)
 [![Works on stock 1.1, GOG, Remastered, Orion Delta, Legacy 1.0, Kobayashi Maru and more](https://img.shields.io/badge/works%20on-stock%201.1%20%7C%20GOG%20%7C%20Remastered%20%7C%20Orion%20Delta%20%7C%20Legacy%201.0%20%7C%20Kobayashi%20Maru%20%7C%20and%20more-blue)](#)
@@ -19,256 +17,157 @@ I've tinkered with BC since not long after it came out, mostly just for myself, 
 >
 > <sub>Provided as is, with no warranty. Back up your install before patching.</sub>
 
-
 ## Download
 
-> **2.47.47 is a BETA Preview focus testing build, NOT COMPLETE YET: it still needs polish.** **AI torpedo logging is ON in this version** (one line per AI torpedo shot in BCUnifiedQoL.log; no gameplay change). New in 2.47.47: Glow Shimmer Fix on by default, FOV sliders act at once in 5-degree steps, Custom page shows only real missions. 2.47.46: mod textures convert once, full Spectate camera (also from the Command QB page), no crash on the next Quick Battle under Remastered/KM, quit pop-up no longer sticks, Command New Game Custom page lists Remastered's missions. 2.47.45: Quick Battle Save/Load fixed, Spectate on every install, mod textures show under Mods page mods. 2.47.44: files removed by Windows Security are named with restore steps, KM with LCARS Command starts on the Command page, Themes drawer POINTER fix. 2.47.43: Themes drawer v2 with 17 mouse cursor skins, menu movies keep playing when you alt-tab, all logs in a Logs folder, our Quick Battle / Configure / Multiplayer / Co-op pages under every mod. 2.47.41: MouseNX fixes the old arrow showing next to ours on Windows (also at 800 and 1280 interface widths) and is now on for Essential installs too; Configure > Mods shows the right version after a PATCH.bat install. 2.47.40: gas giants get their remastered PlanetNX map, graphics-pack planet lists apply without a restart, the Command Main page shows your ship when you have saves, and the QoL version shows on the start pages. 2.47.39: the in-game updater download works again (**if you are on 2.47.34 to 2.47.38, install 2.47.39 once with PATCH.bat**), PlanetNX works with Mods page mods and every planet gets the round model and effects, mutators stay on after a mod switch, the automatic Wine overrides cover d3d9 on every Proton, and a second MouseNX pointer-trail fix. 2.47.38: the LCARS Command Configure > MODS page and its Restart and switch button work again. 2.47.37: MouseNX no longer leaves a pointer trail on Windows (thanks Daimo). 2.47.36: a new theme now applies from the main menu, and LCARS Command fixes (Mods > Downloads list lines up again, Continue page tiles and ship clip). 2.47.35 brought **MouseNX**, on by default: the graphics layer runs the mouse, so the pointer moves smoothly and stays inside the game window (`[MouseNX] Enabled|0` gives the old mouse back). 2.47.34: automatic Wine DLL overrides, no Steam launch option needed.
+**[Download 2.47.49 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.49-beta-preview)** (release page: zip, SHA-256 and what's new)
+Direct zip: [BC-Unified-QoL-Patch-2.47.49-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.49-beta-preview/BC-Unified-QoL-Patch-2.47.49-BETA-Preview.zip)
 
-**[Download 2.47.47 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.47-beta-preview)**: the patch zip, its SHA-256, What's New and the Testing focus. Direct zip: [BC-Unified-QoL-Patch-2.47.47-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.47-beta-preview/BC-Unified-QoL-Patch-2.47.47-BETA-Preview.zip) (the "Source code" files on release pages are only this readme). Previous: **[2.47.25 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.25-beta-preview)**, **[2.47.24 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.24-beta-preview)**, **[2.47.23 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.23-beta-preview)**, **[2.47.22 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.22-beta-preview)**, **[2.47.21 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.21-beta-preview)**, **[2.47.20 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.20-beta-preview)**, **[2.47.19 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.19-beta-preview)**, **[2.47.18 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.18-beta-preview)**, **[2.47.17 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.17-beta-preview)**, **[2.47.16 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.16-beta-preview)**, **[2.47.15 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.15-beta-preview)**, **[2.47.14 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.14-beta-preview)**, **[2.47.13 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.13-beta-preview)**, **[2.47.12 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.12-beta-preview)**, **[2.47.11 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.11-beta-preview)**, **[2.47.10 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.10-beta-preview)**, **[2.47.9 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.9-beta-preview)**, **[2.47.8 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.8-beta-preview)**, **[2.47.7 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.7-beta-preview)**, **[2.47.6 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.6-beta-preview)**, **[2.47.5 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.5-beta-preview)**, **[2.47.4 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.4-beta-preview)**, **[2.47.3 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.3-beta-preview)**, **[2.47.2 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.2-beta-preview)**, **[2.47.1 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.1-beta-preview)**, **[2.47 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47-beta-preview)**, **[2.46 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.46-beta-preview)**, **[2.45](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.45)**.
-All versions: **[Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases)**. No game files here, you need your own copy: **[Star Trek: Bridge Commander on GOG](https://www.gog.com/en/game/star_trek_bridge_commander)** (DRM-free, and the patch supports the GOG exe).
+- This is a BETA Preview testing build. It still needs polish.
+- AI torpedo logging is on in this version (one log line per AI torpedo shot, no gameplay change).
+- Already have the patch? Configure > QOL PATCH (Testing channel) can update it in game, or run the new `PATCH.bat` over your install.
+- The "Source code" files on the release pages are only this readme. Older versions: **[Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases)**.
+- No game files here. You need your own copy: **[Star Trek: Bridge Commander on GOG](https://www.gog.com/en/game/star_trek_bridge_commander)** (DRM-free, the patch supports the GOG exe).
+
+**New in 2.47.49:** no crash when quitting or changing missions or during the power-down exit, no crash on a second resolution change on Windows, planets spin as one body, script errors shown in the console, PATCH.bat skips leftover files from an older patch, and the Logs folder keeps the last 10 runs plus any run that crashed. The full list is on the release page and in `CHANGELOG.txt` in the zip.
 
 ## Install
 
 1. Unzip the patch, easiest inside the game folder next to `stbc.exe` (it asks if it can't find it).
-2. Windows 10/11: run `PATCH.bat`. Nothing else to install. If Windows blocks it: right-click the zip, Properties, tick Unblock, unzip again.
-3. Linux (Steam/Proton, Lutris, Wine): run `./patch.sh`.
-   Tested on, and works best with, **Proton-CachyOS** (SLR build `proton-cachyos-slr-20261005`).
-   Steam launch options: none needed from 2.47.34 (the game sets its own DLL overrides). Older versions: `WINEDLLOVERRIDES="ddraw=n,b;dsound=n,b" %command%`.
+2. Windows 10/11: run `PATCH.bat`. If Windows blocks it: right-click the zip, Properties, tick Unblock, unzip again.
+3. Linux (Steam/Proton, Lutris, Wine): run `./patch.sh`. Works best with **Proton-CachyOS**. No Steam launch options needed.
 4. Remove: `UNDO.bat` (Linux: `./patch.sh undo`).
 
-Full details, every off switch and what's been tested are in the README inside the zip.
+Every off switch and what's been tested are in the README inside the zip.
 
 ## Highlights
 
-- **New in 2.47: Themes.** The menus' colours now come from themes, switched live from the new **Themes tab** on the main menu (or Configure). LcarsNX, stock and your mod's own menus stay the default; a TNG theme is in as a preview, Orion Delta's own themes show up when Orion is installed, and theme packs can be dropped into the Themes folder. This is the first part: more is coming.
-- **New in 2.47: a new LcarsNX main menu and a redesigned Configure** with proper dropdowns, colour schemes for LcarsNX, and opt-in Live light for the backlit panels.
-- **New in 2.47: anti-aliasing modes.** SGSSAA, NVIDIA DLAA, AMD FSR 3.1, Intel XeSS, FXAA and Downsampling, picked in Configure > AA Mode on every menu type.
-- **New in 2.47: widescreen by default, 3D Sound (OpenAL), co-op from any menu, a working bridge viewscreen, and backlit LCARS panels (opt-in).**
-- **Multithreading (version 1).** Spare CPU cores now handle ship proximity and hull damage. This removes the multi-second proximity freezes in big battles (worst went from 6 s to 0.04 s). Smoother big battles, far fewer hitches: in our 81-ship test, hitches over 100 ms fell from 195 to 121. More threading and optimisations to come.
-- **64-bit Memory Helper (version 1).** BC is 32-bit, so everything has to fit in 4 GB and big mods and HD textures run out of room. `bchost.exe` is a separate 64-bit helper that holds big data outside the game's 4 GB and hands it back when needed. Up to 2 GB by default, 3.27 GB held in testing on real Windows. Normal visible file, nothing hidden or packed. If it's missing or stops, the game carries on. On/off in Configure, usage on the Performance Overlay. More optimisations to come.
-- **Torpedo lifetime from the script (2.47).** A torpedo script's GetLifetime() is honoured with no 60 s limit; torpedoes without one live 20 s.
-- **Two torpedo systems.** Ships with two torpedo types fire them separately: second torpedo panel with coloured ammo (Denacity's idea), X fires the second system. Single player, co-op and multiplayer.
-- **Co-op (beta).** Play one mission together. Crew picks seats in the lobby, shared targets, bridge view for crew.
-- **Widescreen done right, in the exe.** Real widescreen resolutions, Hor+ FOV, HUD and fonts sized to your screen. No plugin needed. 4:3 unchanged.
-- **Faster AI in big battles (really on from 2.47).** The AI's route planning reuses answers it already has and skips collision checks between ships that can't meet. Worst late-battle stall went from 1,149 ms to 37 ms in our 81-ship test.
-- **Preload Extended.** Big effect and ship textures load during the loading screen, so the first explosion doesn't stutter.
-- **New LCARS screens.** Configure, Quick Battle with 3D ship preview, New Game, Load Game, Multiplayer, quit dialog, loading screen, Startup and Shutdown Sequences.
-- **Driver-free SGSSAA.** True sparse grid supersampling built into the game through our own d3d9 layer. Any GPU, Windows and Linux, no NVIDIA driver tricks. The first game we know of with SGSSAA built in like this.
-- **Graphics.** Bloom, HDR, per-pixel lighting, ship shadows, colour grading, GPU ship highlights. Every effect has its own switch.
-- **Texture compression.** Compressed DDS textures: video memory 6.6 GB down to 2.8 GB in our tests.
+- **Themes.** Switch the menu look live from the **Themes tab**: LcarsNX, LCARS Command, Classic (stock) and your mod's own menus. Colour schemes, mouse cursor skins and drop-in theme packs.
+- **New LCARS screens.** Main menu, Configure, Quick Battle with 3D ship preview, Save/Load setups and Spectate, New Game, Load Game, Multiplayer, quit dialog, loading screen, Startup and Shutdown Sequences.
+- **Mods page.** Browse, download and switch mods inside the game, powered by GameFront.
+- **Updates itself.** Configure > QOL PATCH checks, downloads, verifies and installs updates, with roll back.
+- **Anti-aliasing.** SGSSAA built into the game (any GPU, no driver tricks), NVIDIA DLAA, AMD FSR 3.1, Intel XeSS, FXAA and Downsampling, in Configure > AA Mode.
+- **Graphics.** Bloom, HDR, per-pixel lighting, ship shadows, colour grading, new planets and sun (PlanetNX, SunNX). Every effect has its own switch.
+- **Widescreen done right, in the exe.** Real widescreen resolutions, Hor+ FOV, HUD and menus scaled for 1440p, 4K and ultrawide. 4:3 unchanged.
+- **Smooth mouse (MouseNX).** The pointer moves smoothly and stays inside the game window.
+- **Multithreading.** Spare CPU cores handle ship proximity and hull damage. Worst big-battle freeze went from 6 s to 0.04 s.
+- **Faster AI in big battles.** Worst late-battle stall went from 1,149 ms to 37 ms in our 81-ship test.
+- **64-bit Memory Helper.** `bchost.exe` holds big data outside the 32-bit game's 4 GB, so big mods and HD textures fit better. If it stops, the game carries on.
+- **Texture compression.** Video memory 6.6 GB down to 2.8 GB in our tests.
+- **Two torpedo systems.** Ships with two torpedo types fire them separately, with a second torpedo panel (Denacity's idea).
+- **Co-op (beta).** Play one mission together: lobby with seats, shared targets, bridge view for crew.
+- **Controller support (early).** Xbox-style pads, bindable in Configure > Controls.
+- **3D Sound (OpenAL)** with headphones, speakers, 5.1 / 7.1 and HRTF.
 - **Performance Overlay.** FPS, frame times, every CPU core, GPU, memory and address space.
-
-## Bug fixes in 2.47 (fixed, please test)
-
-- **2.47.2: Configure lines up on ultrawide screens** (21:9 and wider).
-- **2.47.1: Windows crash at the main menu** fixed (borderless full screen + a small window guard, BCHookProof.dll), and your own dxwrapper.ini lines are now kept. Thanks **Daimo** for testing. Windowed play with VSync on no longer tears (thanks **Denacity**), and the Themes tab also shows when you press Esc in a battle.
-
-- **Faint whine on some sounds and music**: sound output back to stock 22050 Hz (Windows and Linux); a rate you set yourself is kept. Thanks **VonFrank42**.
-- **SunNX: ships drawing through each other when the sun is on screen, jagged sun edge.** Thanks **VonFrank42**.
-- **A dark disc flickering on moons seen through the bridge viewscreen.** Thanks **VonFrank42**.
-- **VonFrank's menus: the LCARS theme can now be picked, and his own intro still plays in fullscreen.** Thanks **VonFrank42**.
-- **Second torpedo system: power use and the Weapons power slider now count both systems.**
-- **Orion / Bedrock: Quick Battle lists the ships inside class sub-menus** (pick, add and fly them). Thanks **Denacity**.
-- **KM (Kobayashi Maru): no more crash from JaggieFix on startup.**
-- **Crash on quitting after loading a campaign save**; old saves load safely. Saving and loading now skip a broken object instead of crashing (logged to saveload-fix.log).
-- **Field of view stuck after changing resolution** (an old stock bug).
-- **Co-op needed the LCARS menu**: it opens from any menu now.
-- **Configure options missing on Classic / stock / Orion / KM menus**: the effect sliders, PlanetNX / SunNX and AA Mode are under Configure > Graphics.
-- **Lower-end graphics without DXVK: texture preloading is off by default**, which stops a crash from running out of memory at high AA.
-- **The log's first line said version 2.11**; it shows 2.47 now. Thanks **VonFrank42**, **Daimo** and **Alex400ZZ** for the logs.
-- **Themes tab: long lists scroll, and the drawer opens above the Performance Overlay.**
-- **AI speed-up (since 2.44) was never switched on** for players; it is on now.
-- **Quick Battle drag and drop** is back.
-- Still to confirm from 2.46: the display auto-fix for old or modded setups (thanks **ACR2023**, **Morgan**, **Alex400ZZ**), less stutter at mission start.
-
-Please also check: Linux without DXVK / native d3d9: texture preload stays off by design (it should run as stock there).
-
-Tell me in **[Issues](https://github.com/aciddesign/STBC-Remastered-Patch/issues)** if any of them still happen.
 
 ## Everything the patch does
 
-### Display and video
-- Widescreen resolutions up to 3840x2160 (sizes your display reports).
-- HUD, LCARS, fonts and weapon markers fit any resolution, even after changing it in game.
-- Hor+ FOV built into the exe. Our own code, hooked in at the camera sites found in AlphaYellow's FOV fix.
-- Real graphics card name shown, z-buffer on for every card.
-- Borderless windowed, big resolutions no longer greyed out.
-- VSync option, fullscreen and windowed.
-- 24-bit depth buffer, far less surface flicker.
-- Menu videos fall back to the largest that fits. Bink made crash-safe in memory.
-- Reworked fullscreen video: the 1080 intro, logo, credits and end movies play cleanly.
-- Widescreen is the default: new installs start at your desktop size (16:9 or wider); old 640x480 / 800x600 / 1024x768 setups move to it.
-- The view widens / narrows at once when you change resolution in game.
-- HUD Scale, Menu Scale and HUD Width in Configure.
-- **UI scaling (2.47) for big screens (1440p, 4K, ultrawide):** HUD Scale and Menu Scale make the flight HUD and the menus bigger, and HUD Width pulls the HUD in on ultrawide. All three are in Configure. Thanks **Avalon304** and the 4K players who asked for it.
-- New Skip Intro Video menu option (General, and the LCARS Display page): turn it on and the opening movies are skipped every launch. Off by default.
-- Faster windowed mode and loading screens.
-- Smooth motion even after days of uptime (no UptimeFaker needed).
-- *More to come.*
+<details>
+<summary><b>Display and video</b></summary>
 
+- Widescreen resolutions up to 3840x2160 (sizes your display reports). New installs start at your desktop size.
+- Hor+ FOV built into the exe (our own code, hooked in at the camera sites found in AlphaYellow's FOV fix). FOV sliders act at once.
+- HUD Scale, Menu Scale and HUD Width in Configure. HUD, LCARS, fonts and weapon markers fit any resolution, even after changing it in game.
+- Borderless windowed, VSync in fullscreen and windowed, 24-bit depth buffer (far less surface flicker).
+- Reworked fullscreen video: intro, logo, credits and end movies play cleanly. Menu movies keep playing when you alt-tab. Skip Intro Video option.
+- Smooth motion even after days of uptime.
+</details>
 
-### Controls
-- 1:1 mouse, no over-rotation, no lost slow movements.
-- Bridge head-look 1:1 (stock was ~7x too fast).
-- Mouse wheel scrolls every menu list.
+<details>
+<summary><b>Controls</b></summary>
+
+- 1:1 mouse, no over-rotation, no lost slow movements. Bridge head-look 1:1 (stock was about 7x too fast).
+- Mouse wheel scrolls every menu list and sets ship speed outside menus.
 - Separate mouse speed and FOV for Tactical and Bridge.
 - Bridge camera shake away from the hit side, with a switch and strength slider.
-- The Esc menu cursor keeps its spot.
-- Mouse wheel sets ship speed outside menus.
-- **Controller support (early version):** Xbox-style (XInput) pads and mouse buttons 4 / 5 bindable in Configure > Controls, LB / RB layers for extra binds, default pad bindings. On by default.
-  - It's in and usable now, but this is an EARLY version. What's coming:
-    - **Next:** the game will support pads properly, with a strong set of default bindings and new UI made for the pad (hold a button for a quick radial menu, menus and screens you can drive with the pad), so it plays like a pad-optimised game for those who want it.
-    - **After that:** HOTAS / joystick support.
-  - Updated in this build: the Controls page shows Xbox button names, turn and roll keep their keyboard keys with a pad plugged in, and pad binds you hold down no longer come back as an empty key after a restart.
-  - Problems? Set `[ControllerNX] Enabled|0` in options.cfg to turn it off.
-- *More to come.*
+- Controller (early): XInput pads and mouse buttons 4 / 5, LB / RB layers, default pad bindings. `[ControllerNX] Enabled|0` turns it off.
+</details>
 
+<details>
+<summary><b>Gameplay</b></summary>
 
-### Gameplay
-- Two torpedo systems (see Highlights). The second system draws its own power and follows the Weapons slider.
-- Phasers scroll at the hardpoint's speed. Tractors use the hardpoint's colours and texture. (Thanks VonFrank for reporting both.)
-- Torpedo spreads home in sooner (0.5 s, was 2 s, adjustable).
-- *Thanks to VonFrank for pushing these three weapons fixes.*
+- Two torpedo systems. The second draws its own power and follows the Weapons slider.
+- Torpedo lifetime from the torpedo script (no 60 s limit). Torpedo spreads home in sooner.
+- Phasers scroll at the hardpoint's speed, tractors use the hardpoint's colours (thanks VonFrank).
 - Weapon hits always light the hull, even on the Borg cube.
-- AI with torpedo evasion off skips the unused torpedo watcher.
 - Bridge crew keep their seats after quit and reload.
-- *More to come.*
+</details>
 
+<details>
+<summary><b>Performance</b></summary>
 
-### Performance
-- Multithreading v1: 0, 1 or 2 helpers, picked for your CPU.
-- Exe CPU fixes (sparse scene lists, scene-bound scanning, proximity pair removal): ~30% less main-thread work in big battles.
-- Preload Extended.
-- AI route-planning cache and collision-check skip (each half can be turned off by deleting `aipathcache.mode` or `aiskip.mode`).
-- Explosions and hits reuse old slots instead of piling up: ~5% more FPS late in long fights, more near the end.
-- Texture compression, DDS made by the exe on first launch with an LCARS progress window.
-- Effect textures kept between missions, other textures freed when you leave one.
-- 64-bit Memory Helper v1.
-- No more GPU readback every frame: the exe skips a back-buffer lock nothing used, which through the wrapper meant a full readback twice a frame.
-- Low-fragmentation heap turned on at start, so memory stays usable for longer.
-- Hull damage texture cache and texture format cache.
-- No menu stutter after the intro.
-- Stock memory leak between missions fixed. Old ships are no longer kept after a mission ends, so long sessions use far less memory (1.1 GB down to 0.47 GB in our test).
-- *More to come.*
+- Multithreading: 0, 1 or 2 helpers, picked for your CPU.
+- Exe CPU fixes: about 30% less main-thread work in big battles.
+- AI route-planning cache and collision-check skip. GridMeX collision broadphase by Mex.
+- Preload Extended: big effect and ship textures load during the loading screen.
+- Texture compression to DDS on first launch, with a progress window.
+- Stock memory leak between missions fixed (1.1 GB down to 0.47 GB in our test).
+- 64-bit Memory Helper, low-fragmentation heap, no needless GPU readback every frame.
+</details>
 
+<details>
+<summary><b>Graphics</b></summary>
 
-### Graphics
-- Anti-aliasing modes (Configure > AA Mode): SGSSAA, NVIDIA DLAA, AMD FSR 3.1 native AA, Intel XeSS native AA, FXAA, plus Downsampling 1.5x / 2x. 3D scene only, menus untouched.
-- PlanetNX and SunNX: new planets (atmosphere, clouds, city lights) and an animated sun with an HD lens flare.
-- ViewscreenNX: the bridge viewscreen picture sits flat at every head angle; the targeting box follows the ship to the edge.
-- Effects look the same with AA on or off; graphics settings live in options.cfg under their own headings.
-- Backlit LCARS panels (Gel, Smoked, Filmed): opt-in, Off by default, in the Themes tab.
-- Switchable effects: Glow Bloom, HDR Scene (FP16), Glow Shimmer Fix, Per-Pixel Lighting, Deband, Rim Light, Ship Shadows, Colour Grade, Planet Glow, Heat Ripple.
-- GPU ship highlights (~7.5% faster).
-- DXVK (Vulkan) set up automatically when supported.
+- AA modes: SGSSAA, DLAA, FSR 3.1 native AA, XeSS native AA, FXAA, Downsampling 1.5x / 2x. 3D scene only, menus untouched.
+- PlanetNX and SunNX: planets with atmosphere, clouds and city lights, an animated sun with an HD lens flare.
+- Switchable effects: Glow Bloom, HDR Scene, Glow Shimmer Fix (on by default), Per-Pixel Lighting, Deband, Rim Light, Ship Shadows, Colour Grade, Planet Glow, Heat Ripple.
+- Bridge viewscreen picture sits flat at every head angle.
+- DXVK (Vulkan) set up automatically when supported, with lower input lag and 16x anisotropic filtering.
 - Effects never draw over menus or the HUD.
-- Performance Overlay in four sizes, with Memory Helper rows.
-- Ship glow maps work with Per-Pixel Lighting.
-- Under DXVK: 1 queued frame for lower input lag, and 16x anisotropic filtering for sharper textures.
-- *More to come.*
+</details>
 
+<details>
+<summary><b>Sound</b></summary>
 
-### Sound
-- High Quality: 64 voices, Full HRTF (stock 22050 Hz output, no whine).
-- 3D Sound (OpenAL): DSOAL + OpenAL Soft, with Headphones / Speakers / 5.1 / 7.1 and HRTF. Off until you pick it.
-- *More to come.*
+- High Quality: 64 voices, Full HRTF, stock 22050 Hz output (no whine).
+- 3D Sound (OpenAL): DSOAL + OpenAL Soft. Off until you pick it.
+</details>
 
+<details>
+<summary><b>Menus and screens</b></summary>
 
-### LCARS screens
-- Configure: sliders, profiles, Mod Menus page, live previews from the Esc menu.
-- On/off switches in Configure > Graphics for Multithreading, Memory Helper and Two Torpedo Systems. Turning torpedoes off brings back the stock weapons panel from the next mission.
-- Themes: Classic (the stock look), LcarsNX and colour scheme packs (TNG 2357 / 2369 / 2375, LCARS Picard / Nemesis), sharp at any resolution, switched live from the Themes tab on the main menu or Configure. Your existing menus stay the default.
-- Classic, stock and mod menus get the graphics sliders and AA Mode under Configure > Graphics.
-- Configure profile bar: Save / Load / Defaults. LcarsNX Configure uses proper dropdowns, with Colour Scheme and Live light under General.
-- Main menu top bar, New Game, Load Game, Multiplayer (plus in-game Esc page), quit dialog.
-- Quick Battle that reads your install's ships and regions (no Foundation needed), with 3D ship and bridge previews and drag and drop into the teams.
-- Quick Battle Spectate mode with its own camera.
-- Early optional cinematic cameras: F7 Duel Cam, F8 War Correspondent. More to come.
-- Glass LCARS: backlit panels, sharp fonts, calmer in-battle Configure backdrop.
-- Menus react at once, nothing stock shows behind them.
-- Startup Sequence ("incoming transmission") and Shutdown Sequence (powers down piece by piece).
-- Loading screen with a progress bar that learns load times. Use your own picture if you like.
+- Themes tab: themes, colour schemes, mouse cursor skins, backlit LCARS panels (opt-in).
+- Configure with sliders, profiles (Save / Load / Defaults), dropdowns and live previews from the Esc menu. Classic, stock and mod menus get the graphics options too.
+- Quick Battle that reads your install's ships and regions (no Foundation needed), 3D ship and bridge previews, drag and drop, saved setups per mod, Spectate with a full cinematic camera.
+- New Game, Load Game, Multiplayer (plus the in-game Esc page), quit dialog, loading screen with a learning progress bar.
+- Startup Sequence and Shutdown Sequence.
 - Orion Delta RC4.1: Theme Selector, mutators and Wave Defense show up.
-- Configure > Display rebuilt: windowed/fullscreen switch and dropdowns, in game.
-- *More to come.*
+</details>
 
+<details>
+<summary><b>Multiplayer and co-op</b></summary>
 
-### Multiplayer
-- New LCARS Multiplayer screen: Internet, LAN and Direct Connect on one page.
-- Passworded games show a padlock, and only ask for a password when they need one.
+- LCARS Multiplayer screen: Internet, LAN and Direct Connect on one page. Passworded games show a padlock.
 - Weapon fire no longer dropped in multiplayer and co-op.
-- *More to come.*
+- Co-op (beta) from any menu theme: lobby with seats (crew, AI or closed), join in progress, shared targeting, bridge view for crew.
+</details>
 
+<details>
+<summary><b>Stability and logs</b></summary>
 
-### Co-op (beta)
-- Opens from any menu theme (Classic, LCARS, mod menus).
-- Host and join from our LCARS screen, not the stock MP screens.
-- Lobby with seats (crew, AI or closed). Host engages when ready.
-- Join in progress.
-- Shared targeting, join/leave lines in chat.
-- Recent addresses are remembered across restarts.
-- Bridge view for crew: switch to the bridge and stand at the Tactical station.
-- Co-op Skirmish, Waves as a test mode.
-- *More to come.*
-
-
-### Stability and logs
-- Crash guards for known stock crashes (freed objects, failed allocations, Python None, 16 MB main thread stack). Fixes for crashes on quit, changing Sound Quality and skipping the intro.
-- Saving fixed (it had quietly broken). Old saves still load.
-- No crash when you quit after loading a campaign save; saving and loading skip a broken object instead of crashing.
-- The crash writer no longer crashes itself, so you get a real report.
-- Configure > resolution > Multiplayer crash fixed.
-- No crash after the intro on mods like KM.
-- Finds wrappers that crash the game (dgVoodoo, ReShade) and compatibility mode, offers to move them aside.
-- One log switch, logs per channel, crash log, last 5 runs kept.
+- Crash guards for known stock crashes, including quitting, changing missions, changing Sound Quality and loading a campaign save.
+- Saving fixed. Old saves still load; a broken object is skipped instead of crashing.
+- Finds wrappers that crash the game (dgVoodoo, ReShade) and compatibility mode, and offers to move them aside.
+- All logs in the Logs folder: the last 10 runs, plus any run that crashed. Script errors show a short line in the console.
 - Optional 4 GB (Large Address Aware) flag.
-- *More to come.*
+</details>
 
-### The patcher
+<details>
+<summary><b>The patcher</b></summary>
+
 - One patcher for Windows and Linux, DXVK on or off.
-- Backs up what it changes. Undo restores only its own backups and puts everything back.
-- Writes a receipt of what it installed.
+- Backs up what it changes and writes a receipt. Undo restores only its own backups.
 - Every exe change checked against the stock bytes first. Nothing applied blind.
 - Script fixes only go over stock files. A mod's own version is left alone.
-- Checks for Vulkan first, and leaves DXVK out with a warning if your PC can't run it (no black screen).
-- It talks like the Enterprise computer: "Working.", "Please confirm.", "Unable to comply.", "Program complete."
+- Names any file your antivirus removed, with the restore steps.
+</details>
 
 ## Coming next: a new UI system (for theme makers)
-The menus are moving to a new UI layer built on RmlUi, an HTML / CSS-style UI kit, drawn by our own renderer inside the game. It's being tested now and isn't in this build.
-- **Themes become files you can edit:** layouts in markup, looks in stylesheets. Make a full theme, or just a colour scheme for an existing one.
-- **Lots of options:** your own layouts, fonts and colours; animations and transitions; gradients; blur, glow and drop-shadow filters; vector (SVG) art.
-- **After Effects animations:** animated pieces made in Adobe After Effects and exported as Lottie files can play in a theme.
-- **Sharp at any resolution**, with live reload while you edit, so you see changes straight away.
-- **Drop-in theme folders** that the Themes tab lists, and later a small theme-maker app to build, export and share themes.
-- Today's colour-scheme packs (theme.cfg) keep working.
 
-## What's to come
-
-More is already planned, and no doubt we'll find more as we go. The aim is to get the most the engine can do and show, any way we can.
-
-- **Volumetric effects.** Explosions, shockwaves, fires and warp with real depth. Next up. It was close to finished and should have been in this release, but lost backups and a bug set it back.
-- **Fire groups.** Put your weapons into groups, with a 4th fire key. Denacity's idea.
-- **Wreck and debris limit.** Keeps the wreckage in check, with a vaporize effect for old wrecks and an Auto mode.
-- **Download ships in game.** Browse and install from inside BC.
-- **Ship damage.** Hull damage with real depth on the ships. In development for a while now, with its own demo tool, and the masking of the right areas is already done. It ships when it meets our quality bar.
-- **Improved collisions.** A more realistic collision rework, built on the damage and break-up system. Parked for now.
-- **New suns.** Stars that behave like stars, novas included.
-- **PlanetFX.** New planets, coming to the game.
-- **Texture streaming.** Big textures loaded as needed, so heavy mods and HD packs fit.
-- **Planet landings.** In research, with texture streaming as the groundwork.
-- **New loading screens.** Bigger plans for these. Then again, with texture streaming, who needs loading screens? 😉
-- **Network upgrades.** Automatic port opening (UPnP), so you won't have to set up port forwarding yourself. Until then, hosts still need to forward the game port. Also planned: a warning when your port is closed, the host sending missing files to players, and steadier online play in general.
-- **Co-op campaign.** The story missions, together.
-- **More co-op on the bridge.** Crew at their stations, synced head-look and arm movement. Parked for now while the core features come first.
-- **Bridge co-op for roleplay groups.** Helm, Tactical, Science, Engineering, captain gives the orders.
-- **Mission scripter.** Ships, objectives, hails and story beats for your own crew.
-- **More screens.** Station console on a second monitor, multi-monitor view, tablet as a station panel.
-- **CameraNX.** Cinematic cameras that frame the battle like a shot from the show.
-- **Steam Deck and macOS.** Coming soon.
-- **VR.** The captain's chair.
-- **The LCARS app.** Install, update and manage the patch and add-ons.
-- **Optional mod pack.** Extras like sound upgrades.
-- And a lot more.
+The menus are moving to a new UI layer built on RmlUi, an HTML / CSS-style UI kit drawn by our own renderer inside the game.
+- **Themes become files you can edit:** layouts in markup, looks in stylesheets. Make a full theme, or just a colour scheme.
+- **Lots of options:** your own layouts, fonts and colours; animations and transitions; gradients; blur, glow and drop-shadow filters; vector (SVG) art; After Effects animations as Lottie files.
+- **Sharp at any resolution**, with live reload while you edit.
+- **Drop-in theme folders** that the Themes tab lists.
 
 ## Thanks
 
