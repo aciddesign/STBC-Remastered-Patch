@@ -19,7 +19,7 @@ I've tinkered with BC since not long after it came out, mostly just for myself, 
 
 ## Download
 
-**[Download 2.47.50 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.50-beta-preview)** (release page: zip, SHA-256 and what's new)
+**[Download 2.47.50 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.50-beta-preview)** (release page: zip, SHA-256 and what's new)
 Direct zip: [BC-Unified-QoL-Patch-2.47.50-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.50-beta-preview/BC-Unified-QoL-Patch-2.47.50-BETA-Preview.zip)
 
 - This is a BETA Preview testing build. It still needs polish.
@@ -27,6 +27,8 @@ Direct zip: [BC-Unified-QoL-Patch-2.47.50-BETA-Preview.zip](https://github.com/a
 - Already have the patch? Configure > QOL PATCH (Testing channel) can update it in game, or run the new `PATCH.bat` over your install.
 - The "Source code" files on the release pages are only this readme. Older versions: **[Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases)**.
 - No game files here. You need your own copy: **[Star Trek: Bridge Commander on GOG](https://www.gog.com/en/game/star_trek_bridge_commander)** (DRM-free, the patch supports the GOG exe).
+
+**2.47.50 is a Release Candidate:** if testers report no major problems, it becomes the main release.
 
 **New in 2.47.50:** the patch ships 2K planet maps (about 370 MB smaller download), with optional 4K and 8K planet map packs that install beside them; 4K or HD maps you already have are kept. The game remembers your window size, Exit quits after a resolution change, and a menu page that fails to load no longer floods the log.
 
