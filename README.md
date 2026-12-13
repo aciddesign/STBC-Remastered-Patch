@@ -19,8 +19,8 @@ I've tinkered with BC since not long after it came out, mostly just for myself, 
 
 ## Download
 
-**[Download 2.47.49 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.49-beta-preview)** (release page: zip, SHA-256 and what's new)
-Direct zip: [BC-Unified-QoL-Patch-2.47.49-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.49-beta-preview/BC-Unified-QoL-Patch-2.47.49-BETA-Preview.zip)
+**[Download 2.47.50 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.50-beta-preview)** (release page: zip, SHA-256 and what's new)
+Direct zip: [BC-Unified-QoL-Patch-2.47.50-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.50-beta-preview/BC-Unified-QoL-Patch-2.47.50-BETA-Preview.zip)
 
 - This is a BETA Preview testing build. It still needs polish.
 - AI torpedo logging is on in this version (one log line per AI torpedo shot, no gameplay change).
@@ -28,7 +28,7 @@ Direct zip: [BC-Unified-QoL-Patch-2.47.49-BETA-Preview.zip](https://github.com/a
 - The "Source code" files on the release pages are only this readme. Older versions: **[Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases)**.
 - No game files here. You need your own copy: **[Star Trek: Bridge Commander on GOG](https://www.gog.com/en/game/star_trek_bridge_commander)** (DRM-free, the patch supports the GOG exe).
 
-**New in 2.47.49:** no crash when quitting or changing missions or during the power-down exit, no crash on a second resolution change on Windows, planets spin as one body, script errors shown in the console, PATCH.bat skips leftover files from an older patch, and the Logs folder keeps the last 10 runs plus any run that crashed. The full list is on the release page and in `CHANGELOG.txt` in the zip.
+**New in 2.47.50:** the patch ships 2K planet maps (about 370 MB smaller download), with optional 4K and 8K planet map packs that install beside them; 4K or HD maps you already have are kept. The game remembers your window size, Exit quits after a resolution change, and a menu page that fails to load no longer floods the log.
 
 ## Install
 
