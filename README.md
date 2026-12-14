@@ -19,8 +19,8 @@ I've tinkered with BC since not long after it came out, mostly just for myself, 
 
 ## Download
 
-**[Download 2.47.56 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.56-beta-preview)** (release page: zip, SHA-256 and what's new)
-Direct zip: [BC-Unified-QoL-Patch-2.47.56-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.56-beta-preview/BC-Unified-QoL-Patch-2.47.56-BETA-Preview.zip)
+**[Download 2.47.57 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.57-beta-preview)** (release page: zip, SHA-256 and what's new)
+Direct zip: [BC-Unified-QoL-Patch-2.47.57-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.57-beta-preview/BC-Unified-QoL-Patch-2.47.57-BETA-Preview.zip)
 
 - This is a BETA Preview testing build. It still needs polish.
 - AI torpedo logging is on in this version (one log line per AI torpedo shot, no gameplay change).
@@ -28,7 +28,9 @@ Direct zip: [BC-Unified-QoL-Patch-2.47.56-BETA-Preview.zip](https://github.com/a
 - The "Source code" files on the release pages are only this readme. Older versions: **[Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases)**.
 - No game files here. You need your own copy: **[Star Trek: Bridge Commander on GOG](https://www.gog.com/en/game/star_trek_bridge_commander)** (DRM-free, the patch supports the GOG exe).
 
-**2.47.56 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+**2.47.57 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+
+**New in 2.47.57:** the Command theme's pages are rebuilt, each with its own frame and colours. The menu no longer opens twice and the left menu no longer flickers.
 
 **New in 2.47.56:** docking at a starbase reloads every torpedo launcher on ships with more than one. Thanks to Morgan for the report.
 
@@ -38,7 +40,7 @@ Direct zip: [BC-Unified-QoL-Patch-2.47.56-BETA-Preview.zip](https://github.com/a
 
 **New in 2.47.53:** with the 4 GB exe, scripts, crew loops and warps no longer stop after long sessions, and some quit crashes are gone, once the game uses more than 2 GB (a stock bug in the action list). Thanks to Morgan for finding it.
 
-**New in 2.47.51 and 2.47.52:** Terra Nova class M planets and real cloud layers on the ocean and standard planets (shipped at 4K, so nobody drops a size), more stock planets use the new maps, Command theme pressed states and a fade when switching themes, and the SunNX row shows ON when it runs. 2.47.56 brought 2K planet maps in the patch (about 370 MB smaller) with optional 4K/8K packs, a remembered window size and Exit after a resolution change. 2.47.56 also brings the Command menu back to full speed with the menu light on.
+**New in 2.47.51 and 2.47.52:** Terra Nova class M planets and real cloud layers on the ocean and standard planets (shipped at 4K, so nobody drops a size), more stock planets use the new maps, Command theme pressed states and a fade when switching themes, and the SunNX row shows ON when it runs. 2.47.57 brought 2K planet maps in the patch (about 370 MB smaller) with optional 4K/8K packs, a remembered window size and Exit after a resolution change. 2.47.57 also brings the Command menu back to full speed with the menu light on.
 
 ## Install
 
