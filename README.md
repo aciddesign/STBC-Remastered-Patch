@@ -19,8 +19,8 @@ I've tinkered with BC since not long after it came out, mostly just for myself, 
 
 ## Download
 
-**[Download 2.47.60 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.60-beta-preview)** (release page: zip, SHA-256 and what's new)
-Direct zip: [BC-Unified-QoL-Patch-2.47.60-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.60-beta-preview/BC-Unified-QoL-Patch-2.47.60-BETA-Preview.zip)
+**[Download 2.47.61 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.61-beta-preview)** (release page: zip, SHA-256 and what's new)
+Direct zip: [BC-Unified-QoL-Patch-2.47.61-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.61-beta-preview/BC-Unified-QoL-Patch-2.47.61-BETA-Preview.zip)
 
 - This is a BETA Preview testing build. It still needs polish.
 - AI torpedo logging is on in this version (one log line per AI torpedo shot, no gameplay change).
@@ -28,7 +28,16 @@ Direct zip: [BC-Unified-QoL-Patch-2.47.60-BETA-Preview.zip](https://github.com/a
 - The "Source code" files on the release pages are only this readme. Older versions: **[Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases)**.
 - No game files here. You need your own copy: **[Star Trek: Bridge Commander on GOG](https://www.gog.com/en/game/star_trek_bridge_commander)** (DRM-free, the patch supports the GOG exe).
 
-**2.47.60 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+**2.47.61 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+
+**New in 2.47.61:** the game no longer reads back the whole screen every frame, so big battles run noticeably faster; the menu pointer and the Quick Battle light sweep cost less to draw.
+
+| Battle | Before | After |
+|---|---|---|
+| 23 ships | 243 fps | 409 fps (+68%) |
+| 81 ships | 72 fps | 83 fps (+16%) |
+
+Screen readback fix alone, measured on Acid's PC with GridMeX off.
 
 **New in 2.47.60:** Command theme polish: relay list, KM custom missions, Configure, Mods strip and pad bar fixes, and a fresh menu opens on Main.
 
@@ -46,7 +55,7 @@ Direct zip: [BC-Unified-QoL-Patch-2.47.60-BETA-Preview.zip](https://github.com/a
 
 **New in 2.47.53:** with the 4 GB exe, scripts, crew loops and warps no longer stop after long sessions, and some quit crashes are gone, once the game uses more than 2 GB (a stock bug in the action list). Thanks to Morgan for finding it.
 
-**New in 2.47.51 and 2.47.52:** Terra Nova class M planets and real cloud layers on the ocean and standard planets (shipped at 4K, so nobody drops a size), more stock planets use the new maps, Command theme pressed states and a fade when switching themes, and the SunNX row shows ON when it runs. 2.47.60 brought 2K planet maps in the patch (about 370 MB smaller) with optional 4K/8K packs, a remembered window size and Exit after a resolution change. 2.47.60 also brings the Command menu back to full speed with the menu light on.
+**New in 2.47.51 and 2.47.52:** Terra Nova class M planets and real cloud layers on the ocean and standard planets (shipped at 4K, so nobody drops a size), more stock planets use the new maps, Command theme pressed states and a fade when switching themes, and the SunNX row shows ON when it runs. 2.47.61 brought 2K planet maps in the patch (about 370 MB smaller) with optional 4K/8K packs, a remembered window size and Exit after a resolution change. 2.47.61 also brings the Command menu back to full speed with the menu light on.
 
 ## Install
 
