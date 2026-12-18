@@ -19,8 +19,8 @@ I've tinkered with BC since not long after it came out, mostly just for myself, 
 
 ## Download
 
-**[Download 2.47.68 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.68-beta-preview)** (release page: zip, SHA-256 and what's new)
-Direct zip: [BC-Unified-QoL-Patch-2.47.68-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.68-beta-preview/BC-Unified-QoL-Patch-2.47.68-BETA-Preview.zip)
+**[Download 2.47.69 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.69-beta-preview)** (release page: zip, SHA-256 and what's new)
+Direct zip: [BC-Unified-QoL-Patch-2.47.69-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.69-beta-preview/BC-Unified-QoL-Patch-2.47.69-BETA-Preview.zip)
 
 - This is a BETA Preview testing build. It still needs polish.
 - AI torpedo logging is on in this version (one log line per AI torpedo shot, no gameplay change).
@@ -28,7 +28,9 @@ Direct zip: [BC-Unified-QoL-Patch-2.47.68-BETA-Preview.zip](https://github.com/a
 - The "Source code" files on the release pages are only this readme. Older versions: **[Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases)**.
 - No game files here. You need your own copy: **[Star Trek: Bridge Commander on GOG](https://www.gog.com/en/game/star_trek_bridge_commander)** (DRM-free, the patch supports the GOG exe).
 
-**2.47.68 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+**2.47.69 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+
+**New in 2.47.69:** KM fixes: the Mod Settings menus open on hand-built KM installs, mission pop-ups like the Galaxy Charts treaty show and work again, and the NanoFX warp camera error after an episode change is gone. KM NanoFX's "Fix Bright Glow Bug" is kept Off so ship glows stay on. New: photo mode (F12). The start-up splash no longer covers the KM or stock intro video. Command theme: Mods page polish, Configure hover glow, and a smoother New Game page. On Windows, the game no longer closes silently at start when Vulkan is missing or too old; it falls back to Windows' own Direct3D 9.
 
 **New in 2.47.68:** the Command theme gets a redesigned Mods page, a reversed Shutter intro and one restart screen for mod switches and patch updates.
 
@@ -69,7 +71,7 @@ Screen readback fix alone, measured on Acid's PC with GridMeX off.
 
 **New in 2.47.53:** with the 4 GB exe, scripts, crew loops and warps no longer stop after long sessions, and some quit crashes are gone, once the game uses more than 2 GB (a stock bug in the action list). Thanks to Morgan for finding it.
 
-**New in 2.47.51 and 2.47.52:** Terra Nova class M planets and real cloud layers on the ocean and standard planets (shipped at 4K, so nobody drops a size), more stock planets use the new maps, Command theme pressed states and a fade when switching themes, and the SunNX row shows ON when it runs. 2.47.68 brought 2K planet maps in the patch (about 370 MB smaller) with optional 4K/8K packs, a remembered window size and Exit after a resolution change. 2.47.68 also brings the Command menu back to full speed with the menu light on.
+**New in 2.47.51 and 2.47.52:** Terra Nova class M planets and real cloud layers on the ocean and standard planets (shipped at 4K, so nobody drops a size), more stock planets use the new maps, Command theme pressed states and a fade when switching themes, and the SunNX row shows ON when it runs. 2.47.69 brought 2K planet maps in the patch (about 370 MB smaller) with optional 4K/8K packs, a remembered window size and Exit after a resolution change. 2.47.69 also brings the Command menu back to full speed with the menu light on.
 
 ## Install
 
