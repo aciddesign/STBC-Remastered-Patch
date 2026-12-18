@@ -243,6 +243,7 @@ Controller causing trouble? Close the game and set `[ControllerNX] Enabled|0` in
 ## GitHub contributions
 
 - Moriarteh (MeX): GridMeX
+- [mhb210](https://github.com/mhb210): SpecularKeep (texture swaps no longer wipe specular maps), PNG screenshots, crash and bug reports from testing
 
 ---
 
