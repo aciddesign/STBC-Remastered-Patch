@@ -19,8 +19,8 @@ I've tinkered with BC since not long after it came out, mostly just for myself, 
 
 ## Download
 
-**[Download 2.47.71 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.71-beta-preview)** (release page: zip, SHA-256 and what's new)
-Direct zip: [BC-Unified-QoL-Patch-2.47.71-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.71-beta-preview/BC-Unified-QoL-Patch-2.47.71-BETA-Preview.zip)
+**[Download 2.47.72 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.72-beta-preview)** (release page: zip, SHA-256 and what's new)
+Direct zip: [BC-Unified-QoL-Patch-2.47.72-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.72-beta-preview/BC-Unified-QoL-Patch-2.47.72-BETA-Preview.zip)
 
 - This is a BETA Preview testing build. It still needs polish.
 - AI torpedo logging is on in this version (one log line per AI torpedo shot, no gameplay change).
@@ -28,7 +28,9 @@ Direct zip: [BC-Unified-QoL-Patch-2.47.71-BETA-Preview.zip](https://github.com/a
 - The "Source code" files on the release pages are only this readme. Older versions: **[Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases)**.
 - No game files here. You need your own copy: **[Star Trek: Bridge Commander on GOG](https://www.gog.com/en/game/star_trek_bridge_commander)** (DRM-free, the patch supports the GOG exe).
 
-**2.47.71 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+**2.47.72 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+
+**New in 2.47.72:** on Windows without Vulkan, textures made after the game rebuilds its graphics device get their names again, so planet effects find them. PCs whose Vulkan lacks a feature DXVK needs (older AMD drivers) now start on Windows' own Direct3D 9 instead of closing.
 
 **New in 2.47.71:** phaser, torpedo and explosion light on ships is set to 0.4 to match the sun (was 1.0); your own value stays. Mod textures that can never be converted are no longer re-tried at every start. A start-up hang with Skip Intro in fullscreen is fixed.
 
