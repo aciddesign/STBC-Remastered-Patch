@@ -19,8 +19,8 @@ I've tinkered with BC since not long after it came out, mostly just for myself, 
 
 ## Download
 
-**[Download 2.47.73 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.73-beta-preview)** (release page: zip, SHA-256 and what's new)
-Direct zip: [BC-Unified-QoL-Patch-2.47.73-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.73-beta-preview/BC-Unified-QoL-Patch-2.47.73-BETA-Preview.zip)
+**[Download 2.47.74 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.74-beta-preview)** (release page: zip, SHA-256 and what's new)
+Direct zip: [BC-Unified-QoL-Patch-2.47.74-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.74-beta-preview/BC-Unified-QoL-Patch-2.47.74-BETA-Preview.zip)
 
 - This is a BETA Preview testing build. It still needs polish.
 - AI torpedo logging is on in this version (one log line per AI torpedo shot, no gameplay change).
@@ -28,7 +28,9 @@ Direct zip: [BC-Unified-QoL-Patch-2.47.73-BETA-Preview.zip](https://github.com/a
 - The "Source code" files on the release pages are only this readme. Older versions: **[Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases)**.
 - No game files here. You need your own copy: **[Star Trek: Bridge Commander on GOG](https://www.gog.com/en/game/star_trek_bridge_commander)** (DRM-free, the patch supports the GOG exe).
 
-**2.47.73 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+**2.47.74 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+
+**New in 2.47.74:** hotfix for 2.47.73: the game no longer crashes when the Quick Battle ship preview swaps ships (a 2.47.73 bug).
 
 **New in 2.47.73:** The Quick Battle ship preview is sharp again and sits in its slot on the LcarsNX page, the pointer scales at 1440p and 4K, the HDR lens flare is in front of the sun again, changing HUD Scale in a mission no longer crashes, Orion Delta opens our Configure and Mods pages again, the Command theme ship clip is back, and the looping beeps behind Configure under KM are gone.
 
