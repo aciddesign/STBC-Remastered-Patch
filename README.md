@@ -32,9 +32,9 @@ Direct zip: [BC-Unified-QoL-Patch-2.47.74-BETA-Preview.zip](https://github.com/a
 
 **New in 2.47.74:** hotfix for 2.47.73: the game no longer crashes when the Quick Battle ship preview swaps ships (a 2.47.73 bug).
 
-**New in 2.47.73:** The Quick Battle ship preview is sharp again and sits in its slot on the LcarsNX page, the pointer scales at 1440p and 4K, the HDR lens flare is in front of the sun again, changing HUD Scale in a mission no longer crashes, Orion Delta opens our Configure and Mods pages again, the Command theme ship clip is back, and the looping beeps behind Configure under KM are gone.
+**New in 2.47.73:** The Quick Battle ship preview is sharp again and sits in its slot on the LcarsNX page, the pointer scales at 1440p and 4K (thanks Daimo), the HDR lens flare is in front of the sun again (thanks Morgan), changing HUD Scale in a mission no longer crashes (thanks Daimo), Orion Delta opens our Configure and Mods pages again (thanks Morgan), the Command theme ship clip is back (thanks Daimo), and the looping beeps behind Configure under KM are gone (thanks Daimo).
 
-**New in 2.47.72:** on Windows without Vulkan, textures made after the game rebuilds its graphics device get their names again, so planet effects find them. PCs whose Vulkan lacks a feature DXVK needs (older AMD drivers) now start on Windows' own Direct3D 9 instead of closing.
+**New in 2.47.72:** on Windows without Vulkan, textures made after the game rebuilds its graphics device get their names again, so planet effects find them. PCs whose Vulkan lacks a feature DXVK needs (older AMD drivers) now start on Windows' own Direct3D 9 instead of closing (thanks JimmyB76).
 
 **New in 2.47.71:** phaser, torpedo and explosion light on ships is set to 0.4 to match the sun (was 1.0); your own value stays. Mod textures that can never be converted are no longer re-tried at every start. A start-up hang with Skip Intro in fullscreen is fixed.
 
