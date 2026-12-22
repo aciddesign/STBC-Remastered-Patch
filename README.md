@@ -19,8 +19,8 @@ I've tinkered with BC since not long after it came out, mostly just for myself, 
 
 ## Download
 
-**[Download 2.47.75 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.75-beta-preview)** (release page: zip, SHA-256 and what's new)
-Direct zip: [BC-Unified-QoL-Patch-2.47.75-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.75-beta-preview/BC-Unified-QoL-Patch-2.47.75-BETA-Preview.zip)
+**[Download 2.47.76 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.76-beta-preview)** (release page: zip, SHA-256 and what's new)
+Direct zip: [BC-Unified-QoL-Patch-2.47.76-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.76-beta-preview/BC-Unified-QoL-Patch-2.47.76-BETA-Preview.zip)
 
 - This is a BETA Preview testing build. It still needs polish.
 - AI torpedo logging is on in this version (one log line per AI torpedo shot, no gameplay change).
@@ -28,7 +28,9 @@ Direct zip: [BC-Unified-QoL-Patch-2.47.75-BETA-Preview.zip](https://github.com/a
 - The "Source code" files on the release pages are only this readme. Older versions: **[Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases)**.
 - No game files here. You need your own copy: **[Star Trek: Bridge Commander on GOG](https://www.gog.com/en/game/star_trek_bridge_commander)** (DRM-free, the patch supports the GOG exe).
 
-**2.47.75 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+**2.47.76 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+
+**New in 2.47.76:** the mouse pointer grows with the screen above 1080p by default and has a Pointer Size slider in Configure (thanks Daimo), and the performance overlay and 2D screens no longer spin away or go black after a crash left an old planet list behind.
 
 **New in 2.47.75:** The Quick Battle menu preview shows station windows and ship lights more clearly, and a mid-battle crash when ships launch escape pods is fixed, DEFAULT in Controls puts keys back again (thanks Alex400ZZ), and the Themes drawer shows a picture of each theme.
 
