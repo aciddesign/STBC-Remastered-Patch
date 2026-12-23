@@ -1,0 +1,73 @@
+--- a/scripts/BCQoLLcarsKeys.py
++++ b/scripts/BCQoLLcarsKeys.py
+@@ -356,7 +356,45 @@
+ 	return f
+ 
+ # ---- the rows: lists, stock lookups, captions, keys ---------------------------------------
++def _YBucket():
++	# MLeo's Key Foundation (Custom/Autoload/000MLeoKeyFoundation.py): mods such as Redistribute Shields and Advanced
++	# Power Control add their keys here; stock KeyboardConfig appends them to each tab (GetSubsForPanel, enabled mutators only)
++	try:
++		m = sys.modules.get('Foundation')
++		if m is not None:
++			return getattr(m, 'g_kKeyBucket', None)
++	except:
++		pass
++	return None
++
++def _YModRows(iTab, lRows):
++	# the Key Foundation rows of this tab after the built-in ones, as stock ShowXxxControls lists them
++	b = _YBucket()
++	if b is None:
++		return lRows
++	try:
++		for Sub in b.GetSubsForPanel(Y_TABNAMES[iTab]):
++			if Sub:
++				s = Sub.GetEventName()
++				if s not in lRows:
++					lRows.append(s)
++	except:
++		_YOnce('modrows%d' % iTab, 'Key Foundation rows of %s not read (%s)' % (Y_TABNAMES[iTab], str(sys.exc_value)))
++	return lRows
++
++def _YIsMod(sName):
++	b = _YBucket()
++	if b is None:
++		return 0
++	try:
++		return b.CheckString(sName)
++	except:
++		return 0
++
+ def _YRowsOf(iTab):
++	return _YModRows(iTab, _YRowsBase(iTab))
++
++def _YRowsBase(iTab):
+ 	if iTab == 0:
+ 		return list(Y_ROWS_GENERAL)
+ 	if iTab == 1:
+@@ -390,6 +428,11 @@
+ def _YSpecMake(sName):
+ 	if _YIsIts(sName):
+ 		return None
++	if _YIsMod(sName):
++		# stock GetKeyboardKeyText / NewKeySelected for a Key Foundation row: its own (event, kind, value), bound on key down
++		b = _YBucket()
++		f = (b.GetEventByString(sName), b.GetEventTypeByString(sName), b.GetEventTypeValByString(sName))
++		return (f, [(App.TGKeyboardEvent.KS_KEYDOWN,) + f])
+ 	KB = App.KeyboardBinding
+ 	KE = App.TGKeyboardEvent
+ 	INT = KB.GET_INT_EVENT
+@@ -463,6 +506,12 @@
+ 			s = str(m.CaptionOf(sName))
+ 		except:
+ 			s = ''
++	elif _YIsMod(sName):
++		# stock shows the Key Foundation entry's KeyName (KeyboardConfig line 573)
++		try:
++			s = str(_YBucket().GetByString(sName).GetKeyName())
++		except:
++			s = ''
+ 	else:
+ 		pDb = None
+ 		try:
