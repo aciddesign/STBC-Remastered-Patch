@@ -30,7 +30,7 @@ Direct zip: [BC-Unified-QoL-Patch-2.47.77-BETA-Preview.zip](https://github.com/a
 
 **2.47.77 is a Release Candidate:** if testers report no major problems, it becomes the main release.
 
-**New in 2.47.77:** the chase camera no longer stutters while your ship turns (thanks Alex400ZZ), and keys that mods add through MLeo's Key Foundation show on the Controls page (thanks Morgan).
+**New in 2.47.77:** the chase camera no longer stutters while your ship turns, and keys that mods add through MLeo's Key Foundation show on the Controls page (thanks Morgan).
 
 **New in 2.47.76:** the mouse pointer grows with the screen above 1080p by default and has a Pointer Size slider in Configure (thanks Daimo), and the performance overlay and 2D screens no longer spin away or go black after a crash left an old planet list behind.
 
@@ -259,7 +259,7 @@ Controller causing trouble? Close the game and set `[ControllerNX] Enabled|0` in
 ## GitHub contributions
 
 - Moriarteh (MeX): GridMeX
-- [Morgan (mhb210)](https://github.com/mhb210): SpecularKeep (texture swaps no longer wipe specular maps), PNG screenshots, mod keys from MLeo's Key Foundation on the Controls page, crash and bug reports from testing
+- Morgan: PngShots / SpecularKeep (PNG screenshots), and mod keys from MLeo's Key Foundation on the Controls page
 
 ---
 
