@@ -19,8 +19,8 @@ I've tinkered with BC since not long after it came out, mostly just for myself, 
 
 ## Download
 
-**[Download 2.47.78 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.78-beta-preview)** (release page: zip, SHA-256 and what's new)
-Direct zip: [BC-Unified-QoL-Patch-2.47.78-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.78-beta-preview/BC-Unified-QoL-Patch-2.47.78-BETA-Preview.zip)
+**[Download 2.47.79 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.79-beta-preview)** (release page: zip, SHA-256 and what's new)
+Direct zip: [BC-Unified-QoL-Patch-2.47.79-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.79-beta-preview/BC-Unified-QoL-Patch-2.47.79-BETA-Preview.zip)
 
 - This is a BETA Preview testing build. It still needs polish.
 - AI torpedo logging is on in this version (one log line per AI torpedo shot, no gameplay change).
@@ -28,7 +28,9 @@ Direct zip: [BC-Unified-QoL-Patch-2.47.78-BETA-Preview.zip](https://github.com/a
 - The "Source code" files on the release pages are only this readme. Older versions: **[Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases)**.
 - No game files here. You need your own copy: **[Star Trek: Bridge Commander on GOG](https://www.gog.com/en/game/star_trek_bridge_commander)** (DRM-free, the patch supports the GOG exe).
 
-**2.47.78 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+**2.47.79 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+
+**New in 2.47.79:** Frame Limit and Menu Frame Limit rows in Configure (refresh, half, quarter), the Linux windowed VSync cap near 60 fps is fixed, co-op shows under KM's menus, follow cameras no longer stall and catch up when the view or target changes, and it should stop the KM ping in the options menu; please report if you still hear it (thanks Daimo).
 
 **New in 2.47.78:** the game starts again on Windows PCs without DXVK, where Windows' own Direct3D refused the new menus and effects (thanks JimmyB76).
 
