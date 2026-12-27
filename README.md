@@ -2,7 +2,7 @@
 
 [![Windows: supported](https://img.shields.io/badge/Windows-supported-2ea44f?logo=windows&logoColor=white)](#install)
 [![Linux: supported](https://img.shields.io/badge/Linux%20(Proton%2FWine)-supported-2ea44f?logo=linux&logoColor=white)](#install)
-[![Latest release](https://img.shields.io/github/v/release/aciddesign/STBC-Remastered-Patch?include_prereleases&label=latest%20release)](https://github.com/aciddesign/STBC-Remastered-Patch/releases)
+[![Latest release](https://img.shields.io/github/v/release/aciddesign/STBC-Remastered-Patch?label=latest%20stable)](https://github.com/aciddesign/STBC-Remastered-Patch/releases)
 [![Game: Star Trek Bridge Commander](https://img.shields.io/badge/game-Star%20Trek%3A%20Bridge%20Commander%20(2002)-blue)](#)
 [![Works on stock 1.1, GOG, Remastered, Orion Delta, Legacy 1.0, Kobayashi Maru and more](https://img.shields.io/badge/works%20on-stock%201.1%20%7C%20GOG%20%7C%20Remastered%20%7C%20Orion%20Delta%20%7C%20Legacy%201.0%20%7C%20Kobayashi%20Maru%20%7C%20and%20more-blue)](#)
 
@@ -19,16 +19,16 @@ I've tinkered with BC since not long after it came out, mostly just for myself, 
 
 ## Download
 
-**[Download 2.47.81 Release Candidate](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.81-beta-preview)** (release page: zip, SHA-256 and what's new)
-Direct zip: [BC-Unified-QoL-Patch-2.47.81-BETA-Preview.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.81-beta-preview/BC-Unified-QoL-Patch-2.47.81-BETA-Preview.zip)
+**[Download 2.47.82 Stable](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.82-stable)** (release page: zip, SHA-256 and what's new)
+Direct zip: [BC-Unified-QoL-Patch-2.47.82-Stable.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.82-stable/BC-Unified-QoL-Patch-2.47.82-Stable.zip)
 
-- This is a BETA Preview testing build. It still needs polish.
+- This is the **Stable** build. New features go to Beta pre-releases on the [Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases) first.
 - AI torpedo logging is on in this version (one log line per AI torpedo shot, no gameplay change).
-- Already have the patch? Configure > QOL PATCH (Testing channel) can update it in game, or run the new `PATCH.bat` over your install.
+- Already have the patch? Configure > QOL PATCH can update it in game (Stable channel; Testing also offers Beta pre-releases), or run the new `PATCH.bat` over your install.
 - The "Source code" files on the release pages are only this readme. Older versions: **[Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases)**.
 - No game files here. You need your own copy: **[Star Trek: Bridge Commander on GOG](https://www.gog.com/en/game/star_trek_bridge_commander)** (DRM-free, the patch supports the GOG exe).
 
-**2.47.81 is a Release Candidate:** if testers report no major problems, it becomes the main release.
+**New in 2.47.82:** fewer antivirus false alarms (SpecularKeep.asi and bchelp.dll rebuilt), the patcher never touches your own model packs, and the in-game updater no longer mistakes some patched exes for unknown ones.
 
 **New in 2.47.81:** esc menu text no longer cuts off at Menu Scale above 100, HUD Scale tops out per resolution so the HUD always fits, Menu Scale holds at 200, the torpedo panel's Intensity row has its own line, two stock crash guards (thanks Morgan), loading some old saves no longer crashes, and co-op buttons no longer show under Orion Delta, where co-op cannot start yet, and photo mode starts again on clean installs.
 
