@@ -73,6 +73,23 @@ Runs on Windows, and on Linux with Proton or Wine.
 | ![Multithreading](https://raw.githubusercontent.com/aciddesign/STBC-Remastered-Patch/readme-media/docs/img/card-mt-freeze.png) | ![Late battle stall](https://raw.githubusercontent.com/aciddesign/STBC-Remastered-Patch/readme-media/docs/img/card-ai-stall.png) |
 | ![Memory leak fix](https://raw.githubusercontent.com/aciddesign/STBC-Remastered-Patch/readme-media/docs/img/card-leak-ram.png) | ![Video memory](https://raw.githubusercontent.com/aciddesign/STBC-Remastered-Patch/readme-media/docs/img/card-vram.png) |
 
+### Community contributions
+
+People who wrote code for the patch or helped track bugs down:
+
+- **Mex (Moriarteh):** GridMeX, the new collision grid that makes 200-ship battles playable (above).
+- **Morgan (mhb210):**
+  - Screenshots save as PNG.
+  - SpecularKeep: mod-swapped ships keep their shine maps.
+  - Keys that mods add through MLeo's Key Foundation now show on the Controls page.
+  - Found the stock bug that stopped scripts and warps in sessions past 2 GB.
+  - Found that starbases only reloaded a ship's first torpedo launcher.
+  - Long-running tests and logs on Kobayashi Maru, DS9FX and Galaxy Charts installs.
+- **MadMikeyB (GameFront):** opened up GameFront's API so the Mods page can download mods inside the game.
+- **Testers whose logs led to fixes:** Daimo (KM, 4K windowed), Alex400ZZ (KM, crash guards, Controls reset), JimmyB76 (Windows without Vulkan), ACR2023 (display settings repair), and everyone on the betas.
+
+Want to help? Pull requests are welcome, and contributors are credited in [GitHub contributions](#github-contributions).
+
 ### VolumetriX (VolX): volumetric shields and weapons
 
 Shields, phasers and torpedoes drawn as real volumes instead of flat sprites, timed and placed by the engine itself. VolX lands in the Beta channel first, right after this release.
