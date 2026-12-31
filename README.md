@@ -22,7 +22,7 @@ I've tinkered with BC since not long after it came out, mostly just for myself, 
 **[Download 2.47.82 Stable](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.82-stable)** (release page: zip, SHA-256 and what's new)
 Direct zip: [BC-Unified-QoL-Patch-2.47.82-Stable.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.82-stable/BC-Unified-QoL-Patch-2.47.82-Stable.zip)
 
-- **Newest Beta: [2.47.84 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.84-beta-preview)** with volumetric shields, torpedoes and phasers (on by default, rows in Configure > Effects > Light and Glow). For testers; Stable above is the one to play on.
+- **Newest Beta: [2.47.85 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.85-beta-preview)** with volumetric shields, torpedoes and phasers (on by default, rows in Configure > Effects > Light and Glow). For testers; Stable above is the one to play on.
 - This is the **Stable** build. New features go to Beta pre-releases on the [Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases) first.
 - AI torpedo logging is on in this version (one log line per AI torpedo shot, no gameplay change).
 - Already have the patch? Configure > QOL PATCH can update it in game (Stable channel; Testing also offers Beta pre-releases), or run the new `PATCH.bat` over your install.
