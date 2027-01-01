@@ -599,6 +599,7 @@ Controller causing trouble? Close the game and set `[ControllerNX] Enabled|0` in
 
 - Moriarteh (MeX): GridMeX
 - [Morgan (mhb210)](https://github.com/mhb210): SpecularKeep (texture swaps no longer wipe specular maps), PNG screenshots, mod keys from MLeo's Key Foundation on the Controls page, crash and bug reports from testing
+- Destructor1701: the idea for the LCARS speed brackets (in development)
 
 ---
 
