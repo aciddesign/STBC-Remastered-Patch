@@ -19,8 +19,8 @@ I've tinkered with BC since not long after it came out, mostly just for myself, 
 
 ## Download
 
-**[Download 2.47.82 Stable](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.82-stable)** (release page: zip, SHA-256 and what's new)
-Direct zip: [BC-Unified-QoL-Patch-2.47.82-Stable.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.82-stable/BC-Unified-QoL-Patch-2.47.82-Stable.zip)
+**[Download 2.47.82.1 Stable](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.82.1-stable)** (release page: zip, SHA-256 and what's new)
+Direct zip: [BC-Unified-QoL-Patch-2.47.82.1-Stable.zip](https://github.com/aciddesign/STBC-Remastered-Patch/releases/download/v2.47.82.1-stable/BC-Unified-QoL-Patch-2.47.82.1-Stable.zip)
 
 - **Newest Beta: [2.47.86 BETA Preview](https://github.com/aciddesign/STBC-Remastered-Patch/releases/tag/v2.47.86-beta-preview)** with volumetric shields, torpedoes and phasers (on by default, rows in Configure > Effects > Light and Glow). For testers; Stable above is the one to play on.
 - This is the **Stable** build. New features go to Beta pre-releases on the [Releases page](https://github.com/aciddesign/STBC-Remastered-Patch/releases) first.
